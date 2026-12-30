@@ -21,6 +21,8 @@ p{margin:.5rem 0 1rem}
 a{color:#006454;text-underline-offset:.2em}
 header a{color:#83ebc3}
 aside{background:#c9f4e5;border:2px solid;padding:1.25rem;border-radius:1rem;box-shadow:0 4px #18263b;margin-bottom:2.2rem}
+[id]{scroll-margin-top:1rem}
+li+li{margin-top:.5rem}
 aside p:last-child{margin-bottom:0}
 small,footer{font-size:.93rem}
 footer{border-top:1px solid #18263b44}
@@ -29,7 +31,7 @@ footer{border-top:1px solid #18263b44}
 <body>
 <header><div>
 <img src="tower.png" width="112" height="112" alt="">
-<div><h1>Juniper Rise</h1><a href="#support">Support</a> &nbsp;·&nbsp; <a href="#privacy">Privacy</a></div>
+<div><h1>Juniper Rise</h1><a href="#support">Support</a> &nbsp;·&nbsp; <a href="#privacy">Privacy</a> &nbsp;·&nbsp; <a href="#choices">Choices</a></div>
 </div></header>
 <main>
 <aside id="support">
@@ -38,18 +40,30 @@ footer{border-top:1px solid #18263b44}
 </aside>
 <article id="privacy">
 <h2>Privacy policy</h2>
-<small>Quantos LLC · Updated December 29, 2026</small>
+<small>Quantos LLC · Updated December 30, 2026</small>
 <p>This policy covers Juniper Rise for iPhone, including its TestFlight builds. You can play without creating a Quantos account or watching an ad.</p>
 <h3>Your towers</h3>
-<p>Your device stores your towers, progress and settings. Juniper Rise does not upload your tower saves to Quantos. Your device backups may include them. On supported devices, optional home details are generated on the device.</p>
+<p>Your device stores your towers, progress and settings. Juniper Rise does not upload your tower saves to Quantos. When iCloud sync is on and iCloud Drive is available, Apple syncs your saves across your devices. Device backups may also include them. On supported devices, optional home details are generated on the device.</p>
 <h3>Game Center</h3>
 <p>If you connect Game Center, Apple processes your player identity, achievements and leaderboard scores. Other players may see your Game Center profile and scores according to your Apple settings. You can stop sharing from the game. Previously submitted records are managed by Apple under its <a href="https://www.apple.com/legal/privacy/en-ww/">privacy policy</a>.</p>
+<h3>Skyline Club</h3>
+<p>If you publish a snapshot, anyone playing can see your buildings, layout, décor and badge counts. This uses Apple’s public CloudKit database and a player identifier to connect the snapshot to your account. Your full save, custom names and balances stay out of the snapshot. Signed visits and compliments are public and friends may recognize your Game Center name.</p>
 <h3>Optional videos</h3>
-<p>The internal ad test uses Google AdMob sample videos. The game contacts Google to check privacy choices and load a video when you use the video feature. Google may process your IP address, approximate location inferred from it, device identifiers, ad interactions, crash logs and performance information to deliver and measure ads, prevent fraud and diagnose problems. We request non-personalized ads and do not send Google your tower saves or Game Center identity.</p>
-<p>You can skip the video feature and let research finish normally. Where available, use Ad privacy choices in the game settings to change your preferences. Learn <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from partner apps</a> and read <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</p>
+<p>You can watch a video to speed up research or construction. Both finish normally if you skip the offer. TestFlight uses sample ads. The App Store game checks a small settings file on quantos.co to see which offers are available. This request contains no save or player ID. Our hosting provider can see your IP address.</p>
+<p>When you choose a video or open ad privacy choices, the game contacts Google to check your privacy options. We request non-personalized ads through Google AdMob. Google may process your IP address, approximate location inferred from it, device identifiers, ad interactions, crash logs and performance information to deliver and measure ads, prevent fraud and diagnose problems. We do not send Google your tower saves or Game Center identity. Learn <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from partner apps</a>.</p>
+<h3>Optional gameplay analytics</h3>
+<p>Sharing is off by default. If you opt in, Google Analytics for Firebase helps us see where players get stuck. Google receives app installation identifiers, app and device information, session activity, game progress, unit types, in-game cash ranges, reminder opens and interactions with optional boosts. Google may infer a general location from your IP address. Firebase Remote Config lets us adjust game timers and boost availability. Analytics events exclude your company name, tower save, Game Center identity and contact details. We disable advertising personalization for analytics.</p>
+<p>Read <a href="https://policies.google.com/privacy">Google’s privacy policy</a> and the <a href="https://firebase.google.com/support/privacy">Firebase privacy guide</a>.</p>
 <h3>Notifications and pictures</h3>
 <p>Reminders are scheduled on your device if you allow them. You can change notification permissions in iPhone Settings. If you save or share a tower picture, iOS sends it to the destination you choose.</p>
-<h3>Retention and your choices</h3>
+<h3 id="choices">Your privacy choices</h3>
+<ul>
+<li>In game settings, turn off <strong>Share gameplay analytics</strong> to stop future collection and reset local analytics data. This does not erase events already sent.</li>
+<li>Open <strong>Ad privacy choices</strong> in settings to review or change options available in your region. This is separate from gameplay analytics.</li>
+<li>Use <strong>iCloud sync</strong> in settings to stop syncing. Manage existing cloud data in your Apple account settings.</li>
+<li>In <strong>Skyline Club</strong>, choose <strong>Remove snapshot</strong> before disconnecting Game Center to remove your shared skyline and its visitor book.</li>
+</ul>
+<h3>Retention and contact</h3>
 <p>Deleting the app removes local game data from your iPhone. Device backups and data held by Apple and Google are subject to their own controls and retention policies. If you email support, Quantos uses the address and details you provide to respond and keeps them as needed to handle your request or meet legal obligations.</p>
 <p>For privacy questions, access or deletion requests, contact <a href="mailto:hello@quantos.co?subject=Juniper%20Rise%20privacy">hello@quantos.co</a>. We’ll post changes to this policy here.</p>
 </article>
